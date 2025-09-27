@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <title>My Hometown</title>
+</head>
+<body>
+    <nav class="top-navigation-pane">
+        <a href="https://maps.app.goo.gl/TKioDo8ixb96HXrz5" target="_blank" title="Go to Valenzuela City in Google Maps">
+            <div class="name-and-icon">
+                <img src="assets/logo.png" class="logo" alt="Valenzuela City Logo">
+                <div class="vertical-line"></div>
+                <h1>Valenzuela City</h1>
+            </div>
+        </a>
+
+
+        <!-- add space between -->
+        <div class="nav-pane-space"></div>
+
+        <div class="navigation-links">
+            <a href="index.html"><div class="navigation-box">Home</div></a>
+            <a href="heroes.html"><div class="navigation-box">Heroes</div></a>
+            <a href="activities.html"><div class="navigation-box">Activities</div></a>
+            <a href="guides.html"><div class="navigation-box">Guides</div>  </a>
+        </div>
+    </nav>
+    
+    <div class="top-bar-space"></div>
+
+    <div class="guides" id="guide-container">
+        <div class="guide-card">
+            <h1 class="guide-title">Visit Historical Places</h1>
+            <img class="guide-img" title="Arkong Bato Park" src="https://bubblcom.wordpress.com/wp-content/uploads/2022/03/arkong_bato__valenzuela_city-2.jpg" alt="Arkong Bato">
+            <div class="text-content">
+                - Visit Museo Valenzuela / Museo ni Dr. Pio Valenzuela to learn about the city’s rich history. <br>
+                - Explore old churches like San Diego de Alcala Church, one of the oldest in the area.
+            </div>
+        </div>
+        <div class="guide-card">
+            <h1 class="guide-title">Parks & Leisure</h1>
+            <img class="guide-img" title="Valenzuela Family Park" src="https://img5.boatcdn.com/review_img/753edf4f660decb8257e292e603d98c1" alt="Valenzuela Family Park">
+            <div class="text-content">
+                - Relax at People’s Park or Family Park, ideal for family outings. <br>
+                - Try jogging or biking at Town’s local open spaces.
+            </div>
+        </div>
+        <div class="guide-card">
+            <h1 class="guide-title">Food & Dining</h1>
+            <img class="guide-img" title="Putong Pulo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXvZNfbzO5MHAKnFN9BoowGJBUOH7s344TvA&s" alt="Putong Pulo">
+            <div class="text-content">
+                - Taste local specialties at panciterias and carinderias.<br>
+                - Visit modern dining hubs like Malanday Food Park for a variety of eats.
+            </div>
+        </div>
+        <div class="guide-card">
+            <h1 class="guide-title">Shopping & Essentials</h1>
+            <img class="guide-img"  title="SM Valenzuela" src="https://cdn.manilastandard.net/wp-content/uploads/2023/12/406790586_1070345360825049_2213063613431921229_n.jpg" alt="SM Valenzuela">
+            <div class="text-content">
+                - Shop at SM City Valenzuela or Puregold Malinta for daily needs. <br>
+                - Support local businesses at Valenzuela City Public Market.
+            </div>
+        </div>
+        <div class="guide-card">
+            <h1 class="guide-title">Transportation & Accessibility</h1>
+            <img class="guide-img" title="NLEX Valenzuela" src="https://media.philstar.com/photos/2020/12/06/nlex-closed-virus2020-03-1716-05-32_2020-12-06_10-23-47.jpg" alt="NLEX Valenzuela">
+            <div class="text-content">
+                - Easily accessible via North Luzon Expressway (NLEX).<br>
+                - Local jeepneys, tricycles, and buses connect neighborhoods and nearby cities.
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    const container = document.getElementById("guide-container");
+    const sections = document.querySelectorAll(".guide-card");
+
+    container.addEventListener("scroll", () => {
+        sections.forEach(section => {
+            const rect = section.getBoundingClientRect();
+
+            if (rect.top < window.innerHeight - 100) {
+            section.classList.add("visible");
+            }
+        });
+    });
+</script>
+</html>

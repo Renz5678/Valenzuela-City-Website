@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <title>My Hometown</title>
+</head>
+<body>
+    <nav class="top-navigation-pane">
+        <a href="https://maps.app.goo.gl/TKioDo8ixb96HXrz5" target="_blank" title="Go to Valenzuela City in Google Maps">
+            <div class="name-and-icon">
+                <img src="assets/logo.png" class="logo" alt="Valenzuela City Logo">
+                <div class="vertical-line"></div>
+                <h1>Valenzuela City</h1>
+            </div>
+        </a>
+
+
+        <!-- add space between -->
+        <div class="nav-pane-space"></div>
+
+        <div class="navigation-links">
+            <a href="index.html"><div class="navigation-box">Home</div></a>
+            <a href="heroes.html"><div class="navigation-box">Heroes</div></a>
+            <a href="activities.html"><div class="navigation-box">Activities</div></a>
+            <a href="guides.html"><div class="navigation-box">Guides</div>  </a>
+        </div>
+    </nav>
+    
+    <div class="top-bar-space"></div>
+
+    <div class="guides" id="guide-container">
+    <div class="guide-card">
+        <h1 class="guide-title">Dr. Pio Valenzuela</h1>
+        <img class="guide-img" src="assets/pio.png" alt="Dr. Pio Valenzuela">
+        <div class="text-content">
+            - Physician and revolutionary leader <br> 
+            - A key figure in the Katipunan <br> 
+            - Namesake of Valenzuela City
+        </div>
+    </div>
+    <div class="guide-card">
+        <h1 class="guide-title">General Tiburcio De Leon</h1>
+        <img class="guide-img" src="assets/tibo.png" alt="General Tiburcio De Leon">
+        <div class="text-content">
+            - Born in Polo (now Valenzuela), active Katipunan general <br> 
+            - Helped organize resistance groups in Polo and neighboring areas
+        </div>
+    </div>
+    <div class="guide-card">
+        <h1 class="guide-title">Capt. Delfin Velilla</h1>
+        <img class="guide-img" src="assets/kap.png" alt="Capt. Delfin Velilla">
+        <div class="text-content">
+            - Born in Balangkas, Polo <br> 
+            - A promising medical student and violinist who shifted to revolutionary work <br>
+            - Helped create explosives for the Katipunan
+        </div>
+    </div>
+    <div class="guide-card">
+        <h1 class="guide-title">Ignacio Serapio Santiago Sr.</h1>
+        <img class="guide-img" src="assets/ignacio.png" alt="Ignacio Serapio Santiago Sr.">
+        <div class="text-content">
+            - Served as mayor of Polo (Valenzuela) and later Governor of Bulacan <br> 
+            - Part of the political leadership of Valenzuela in mid-20th century <br> 
+            - Namesake of Valenzuela City
+        </div>
+    </div>
+</div>
+</body>
+<script>
+        const container = document.getElementById("guide-container");
+    const sections = document.querySelectorAll(".guide-card");
+
+    container.addEventListener("scroll", () => {
+        sections.forEach(section => {
+            const rect = section.getBoundingClientRect();
+
+            if (rect.top < window.innerHeight - 100) {
+            section.classList.add("visible");
+            }
+        });
+    });
+</script>
+</html>
